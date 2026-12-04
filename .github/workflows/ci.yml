@@ -1,6 +1,6 @@
 name: CI Liste de taches
 on: [push, pull_request]
-jobs:
+ jobs:
   verifier:
     runs-on: ubuntu-latest
     steps:
